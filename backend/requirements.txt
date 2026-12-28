@@ -1,7 +1,16 @@
+<<<<<<< HEAD
 
 Django
 djangorestframework
 psycopg2-binary
 python-dotenv
 django-cors-headers
+=======
+
+Django
+djangorestframework
+psycopg2-binary
+python-dotenv
+django-cors-headers
+>>>>>>> 59edb98e0476a6df89fcd031abbf482c93bb13e1
 Pillow
