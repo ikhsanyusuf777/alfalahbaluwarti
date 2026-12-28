@@ -81,7 +81,10 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     h.strip()
-    for h in os.getenv("ALLOWED_HOSTS", "127.0.0.1,localhost").split(",")
+    for h in os.getenv(
+        "ALLOWED_HOSTS",
+        "127.0.0.1,localhost,alfalahbaluwarti-ay81.vercel.app"
+    ).split(",")
     if h.strip()
 ]
 
